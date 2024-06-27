@@ -1,45 +1,47 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
+The goal of this project is to utilize the knowledge gained during the course to build a custom image using the latest linux kernel and Yocto. Embedded Linux is used a lot in automotive applications and for my project I will implement a program that captures canbus data and trasfers it to a cloud based MQTTT broker. The application that runs the MQTT client will run in a docker container. I
 Include at least one block diagram showing all hardware components and interactions.
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I will be using Yocto.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+I will use a Raspberry Pi5 for this project. The hardware is similar to a mid-level automotive SBC used as a gateway device. I am doing this project by myself so I cannot implement a hardware canbus driver in the time assigned to complete this project. I will enable virtual can in the linux kernel and write a program that run at startup using systemd. This program will simulate canbus data from a single id with random data. 
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+I will source the Rpi5 myself.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+I will be using the following yocto layers to build support for docker.
+- meta-openembedded/meta-python
+- meta-openembedded/meta-networking
+- meta-openembedded/meta-filesystems
+- meta-virtualization
+
+I will also use
+- Paho MQTT C++ library from eclipse for running the MQTT client.
+- I will use the free MQTT broker available at test.mosquitto.org.
+- I will use MQTT.fx; a free MQTT client to show the data being received from the MQTT broker.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Creation of custom layers, adding layers from open embedded. Systemd services. Using syslog for debugging.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Enabling Docker on target device, building a c++ project inside a docker container and releasing an image to docker hub.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+None
 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-alighadyali]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Canbus simulator code will be hosted in in a repository at [https://github.com/alighadyali/cansim]
 
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Sim to MQTT container and code will be hosted in a repository at [https://github.com/alighadyali/cansim_mqtt]
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
