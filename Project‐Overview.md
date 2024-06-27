@@ -1,8 +1,8 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 The goal of this project is to utilize the knowledge gained during the course to build a custom image using the latest linux kernel and Yocto. Embedded Linux is used a lot in automotive applications and for my project I will implement a program that captures canbus data and trasfers it to a cloud based MQTTT broker. The application that runs the MQTT client will run in a docker container. I
 Include at least one block diagram showing all hardware components and interactions.
+
+![Diagram](diagram.png)
 
 
 # Target Build System
@@ -32,16 +32,15 @@ Creation of custom layers, adding layers from open embedded. Systemd services. U
 Enabling Docker on target device, building a c++ project inside a docker container and releasing an image to docker hub.
 
 # Shared Material
-None
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-alighadyali]
+Buildroot or Yocto Repository will be hosted at [Image](https://github.com/cu-ecen-aeld/final-project-alighadyali)
 
-Canbus simulator code will be hosted in in a repository at [https://github.com/alighadyali/cansim]
+Canbus simulator code will be hosted in in a repository at [cansim](https://github.com/alighadyali/cansim)
 
-Sim to MQTT container and code will be hosted in a repository at [https://github.com/alighadyali/cansim_mqtt]
+Sim to MQTT container and code will be hosted in a repository at [cansim-mqtt](https://github.com/alighadyali/cansim_mqtt)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/users/alighadyali/projects/1)
