@@ -21,7 +21,7 @@ I will be using the following yocto layers to build support for docker.
 - meta-virtualization
 
 I will also use
-- Paho MQTT C++ library from eclipse for running the MQTT client.
+- [Paho MQTT C++](https://github.com/eclipse/paho.mqtt.cpp) library from eclipse for running the MQTT client.
 - I will use the free MQTT broker available at test.mosquitto.org.
 - I will use MQTT.fx; a free MQTT client to show the data being received from the MQTT broker.
 
@@ -33,6 +33,12 @@ Enabling Docker on target device, building a c++ project inside a docker contain
 
 # Shared Material
 N/A
+
+# Group Overview
+N/A
+
+## Team project members:
+Ali Ghadyali 
 
 # Source Code Organization
 
