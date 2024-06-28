@@ -13,8 +13,8 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | alighadyali              | [Yocto environment and project setup](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/1) |
-| Sprint 1     | :x:       | alighadyali              | [Add layers/kernel features required to include docker and vcan0](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/2) |
+| Sprint 1     | :heavy_check_mark:  | alighadyali              | [Yocto environment and project setup](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/1) |
+| Sprint 1     | :heavy_plus_sign:       | alighadyali              | [Add layers/kernel features required to include docker and vcan0](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/2) |
 | Sprint 2     | :x:                | alighadyali              | [Develop simcan and cansim-mqtt applications](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/3) |
 | Sprint 2     | :x:       | alighadyali              | [Test simcan and cansim-mqtt on host machine](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/4) |
 | Sprint 2     | :x:       | alighadyali              | [Customize recipes to begin simcan and can-mqtt automatically at bootup](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/5) |
