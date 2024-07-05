@@ -42,7 +42,7 @@ Ali Ghadyali
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [Image](https://github.com/cu-ecen-aeld/final-project-alighadyali)
+Buildroot or Yocto Repository will be hosted at [Rpi5 Image](https://github.com/cu-ecen-aeld/final-project-alighadyali)
 
 Canbus simulator code will be hosted in in a repository at [cansim](https://github.com/alighadyali/cansim)
 
