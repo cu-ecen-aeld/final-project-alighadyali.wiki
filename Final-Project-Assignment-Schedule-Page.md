@@ -1,4 +1,3 @@
-
 ## Status Icons
 Please use these status icons for the status column:
 
@@ -20,4 +19,4 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:       | alighadyali              | [Customize recipes to begin simcan and can-mqtt automatically at bootup](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/5) |
 | Sprint 3     | :heavy_check_mark:       | alighadyali              | [Create image for target](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/6) |
 | Sprint 3     | :heavy_check_mark:       | alighadyali              | [Target connects to WiFi with credentials passed from the recipe](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/7) |
-| Sprint 3     | :heavy_plus_sign:       | alighadyali              | [Verify project and make video](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/8) |
+| Sprint 3     | :heavy_check_mark:       | alighadyali              | [Verify project and make video](https://github.com/cu-ecen-aeld/final-project-alighadyali/issues/8) |
