@@ -50,3 +50,6 @@ Sim to MQTT container and code will be hosted in a repository at [cansim-mqtt](h
 
 # Schedule Page
 [Schedule](https://github.com/users/alighadyali/projects/1)
+
+# Video Demo Page
+[Final-Project-Demo-Video](https://github.com/cu-ecen-aeld/final-project-alighadyali/wiki/Final-Project-Demo-Video)
